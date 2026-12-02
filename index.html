@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR" class="no-icons">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Construindo seu Kit Físico — informações para preparação e entrega do seu kit.">
+  <meta name="theme-color" content="#F3F0E8">
+  <title>Construindo seu Kit Físico — Lucas Lima</title>
+  <link rel="icon" href="https://raw.githubusercontent.com/lulucaoft/construindo_seu_projeto/main/Caca.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar">
+  <div class="header-main">
+    <div class="logo-area">
+      <img
+        src="https://raw.githubusercontent.com/lulucaoft/construindo_seu_projeto/main/Caca.png"
+        alt="Cacá, mascote de Lucas Lima"
+      >
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-unit">
+          <span class="mq-name">LUCAS LIMA</span>
+          <span class="mq-sep">✳</span>
+          <span class="mq-role">design gráfico</span>
+          <span class="mq-sep">✳</span>
+        </div>
+
+        <div class="marquee-unit">
+          <span class="mq-name">LUCAS LIMA</span>
+          <span class="mq-sep">✳</span>
+          <span class="mq-role">design gráfico</span>
+          <span class="mq-sep">✳</span>
+        </div>
+
+        <div class="marquee-unit">
+          <span class="mq-name">LUCAS LIMA</span>
+          <span class="mq-sep">✳</span>
+          <span class="mq-role">design gráfico</span>
+          <span class="mq-sep">✳</span>
+        </div>
+
+        <div class="marquee-unit">
+          <span class="mq-name">LUCAS LIMA</span>
+          <span class="mq-sep">✳</span>
+          <span class="mq-role">design gráfico</span>
+          <span class="mq-sep">✳</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="color-bar" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </div>
+
+  <div class="progress-strip">
+    <span id="stepLabel">ABERTURA</span>
+    <div class="progress">
+      <span id="progressBar"></span>
+    </div>
+    <span id="progressCount">00 / 04</span>
+  </div>
+</header>
+
+<main>
+  <section class="screen active intro" data-label="ABERTURA" style="--accent:var(--red)">
+    <div class="kicker">FORMULÁRIO 02 / KIT FÍSICO</div>
+    <div class="intro-layout">
+      <div>
+        <p class="overline">DO DIGITAL PARA O MUNDO REAL</p>
+        <h1>SEU PROJETO<br><span class="h-light">EM</span> <span class="accent-word">MÃOS.</span></h1>
+        <p class="intro-copy">O projeto ganhou forma. Agora, vamos organizar os detalhes para preparar e encaminhar seu kit físico com cuidado.</p>
+        <p class="micro">IDENTIFICAÇÃO · ENDEREÇO · ENTREGA · CONFERÊNCIA</p>
+      </div>
+      <div class="intro-stamp">
+        <div class="stamp-top">LL / OBJETO 02</div>
+        <div class="stamp-symbol">✳</div>
+        <div class="stamp-bottom">FEITO PARA<br>SAIR DA TELA.</div>
+      </div>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-note"><span class="note-mark">01—04</span><span>Leva cerca de 3 minutos.<br>Tenha em mãos os dados do endereço.</span></div>
+      <button class="primary" id="start">COMEÇAR <span>↗</span></button>
+    </div>
+  </section>
+
+  <section class="screen" data-label="IDENTIFICAÇÃO" style="--accent:var(--red)">
+    <div class="step-head">
+      <div class="step-num">01</div>
+      <div><div class="kicker">QUEM RECEBE?</div><h2>Vamos começar<br><span class="h-light">pelo seu nome.</span></h2></div>
+    </div>
+    <p class="hint">Esses dados me ajudam a identificar seu pedido e entrar em contato caso seja necessário confirmar alguma informação.</p>
+    <div class="form-fields">
+      <label class="field-label" for="name">Nome completo <span>obrigatório</span></label>
+      <input id="name" autocomplete="name" placeholder="Como devo chamar você?" required>
+      <div class="two-fields">
+        <div><label class="field-label" for="phone">WhatsApp <span>obrigatório</span></label><input id="phone" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
+        <div><label class="field-label" for="email">E-mail <span>opcional</span></label><input id="email" type="email" autocomplete="email" placeholder="voce@email.com"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" data-label="ENDEREÇO" style="--accent:var(--blue)">
+    <div class="step-head">
+      <div class="step-num">02</div>
+      <div><div class="kicker">PONTO DE PARTIDA</div><h2>Onde você<br><span class="h-light">está?</span></h2></div>
+    </div>
+    <p class="hint">Informe o endereço de referência do pedido. Se o kit precisar chegar em outro lugar, você poderá indicar o destino na próxima etapa.</p>
+    <div class="form-fields">
+      <label class="field-label" for="street">Rua / avenida <span>obrigatório</span></label><input id="street" autocomplete="address-line1" placeholder="Nome da rua ou avenida" required>
+      <div class="two-fields">
+        <div><label class="field-label" for="number">Número <span>obrigatório</span></label><input id="number" placeholder="Nº" required></div>
+        <div><label class="field-label" for="complement">Complemento <span>opcional</span></label><input id="complement" placeholder="Casa, apto, bloco..."></div>
+      </div>
+      <div class="two-fields">
+        <div><label class="field-label" for="district">Bairro <span>obrigatório</span></label><input id="district" autocomplete="address-level3" required></div>
+        <div><label class="field-label" for="cep">CEP <span>obrigatório</span></label><input id="cep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" required></div>
+      </div>
+      <div class="two-fields">
+        <div><label class="field-label" for="city">Cidade <span>obrigatório</span></label><input id="city" autocomplete="address-level2" required></div>
+        <div><label class="field-label" for="state">Estado <span>obrigatório</span></label><input id="state" maxlength="2" placeholder="BA" required></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" data-label="DESTINO" style="--accent:var(--yellow)">
+    <div class="step-head">
+      <div class="step-num">03</div>
+      <div><div class="kicker">O DESTINO DO KIT</div><h2>Para onde<br><span class="h-light">ele vai?</span></h2></div>
+    </div>
+    <p class="hint">O local de entrega é o mesmo endereço informado ou devemos encaminhar para outro destino?</p>
+    <div class="choice-grid" id="deliveryChoice">
+      <button type="button" class="choice selected" data-choice="same"><span class="choice-index">A</span><strong>NO MESMO ENDEREÇO</strong><small>Usar o endereço que você informou.</small><span class="choice-check">✓</span></button>
+      <button type="button" class="choice" data-choice="other"><span class="choice-index">B</span><strong>OUTRO LOCAL</strong><small>Informar um endereço de entrega diferente.</small><span class="choice-check">+</span></button>
+    </div>
+    <div id="otherAddress" class="other-address" hidden>
+      <div class="rule thin"></div>
+      <div class="kicker">ENDEREÇO DE ENTREGA</div>
+      <label class="field-label" for="receiver">Nome de quem recebe <span>opcional</span></label><input id="receiver" placeholder="Nome do destinatário">
+      <label class="field-label" for="dStreet">Rua / avenida <span>obrigatório</span></label><input id="dStreet" placeholder="Nome da rua">
+      <div class="two-fields"><div><label class="field-label" for="dNumber">Número <span>obrigatório</span></label><input id="dNumber" placeholder="Nº"></div><div><label class="field-label" for="dComplement">Complemento</label><input id="dComplement" placeholder="Casa, apto..."></div></div>
+      <div class="two-fields"><div><label class="field-label" for="dDistrict">Bairro <span>obrigatório</span></label><input id="dDistrict"></div><div><label class="field-label" for="dCep">CEP <span>obrigatório</span></label><input id="dCep" inputmode="numeric" placeholder="00000-000"></div></div>
+      <div class="two-fields"><div><label class="field-label" for="dCity">Cidade <span>obrigatório</span></label><input id="dCity"></div><div><label class="field-label" for="dState">Estado <span>obrigatório</span></label><input id="dState" maxlength="2" placeholder="BA"></div></div>
+    </div>
+    <div class="rule thin"></div>
+    <label class="field-label" for="instructions">Referência e instruções <span>opcional</span></label>
+    <textarea id="instructions" placeholder="Ponto de referência, horário preferencial ou algum detalhe importante para a entrega."></textarea>
+    <div class="privacy-note"><span>✳</span><p><strong>Privacidade, sem promessas vazias.</strong> Este formulário não envia seus dados para um banco de dados nem os salva no navegador. As informações ficam apenas nesta página enquanto ela estiver aberta e são inseridas em uma mensagem do WhatsApp quando você solicitar o envio. Você poderá revisar a mensagem e decidir se deseja enviá-la. Ao abrir o WhatsApp, aplicam-se as políticas e configurações desse serviço. Nenhum sistema pode garantir segurança absoluta — por isso, não informe documentos, senhas ou dados que não sejam necessários para a entrega.</p></div>
+  </section>
+
+  <section class="screen" data-label="CONFERÊNCIA" style="--accent:var(--red)">
+    <div class="step-head">
+      <div class="step-num">04</div>
+      <div><div class="kicker">ÚLTIMA CONFERÊNCIA</div><h2>Está tudo<br><span class="h-light">no lugar?</span></h2></div>
+    </div>
+    <p class="hint">Confira os dados antes de abrir o WhatsApp. A mensagem só será enviada quando você confirmar o envio por lá.</p>
+    <div id="summary" class="summary"></div>
+    <div class="send-note"><span>↗</span><p>Ao continuar, o WhatsApp abrirá com as informações organizadas. Você ainda poderá revisar, editar ou cancelar antes de enviar.</p></div>
+    <p class="error" id="errorMessage" role="alert"></p>
+    <button id="sendWhatsApp" class="primary send-button">ABRIR WHATSAPP <span>↗</span></button>
+  </section>
+
+  <nav class="controls" aria-label="Navegação do formulário">
+    <button id="back" class="ghost-btn" disabled>← VOLTAR</button>
+    <span class="controls-center" id="controlsCenter">UM KIT, UM DESTINO.</span>
+    <div class="controls-right"><button id="restart" class="ghost-btn">RECOMEÇAR ↺</button><button id="next" class="primary small-primary">CONTINUAR →</button></div>
+  </nav>
+</main>
+
+<!-- ===== COLOFÃO / CONTATO ===== -->
+<footer class="colophon">
+  <div class="colo-grid">
+
+    <div class="colo-id">
+      <img
+        src="https://raw.githubusercontent.com/lulucaoft/construindo_seu_projeto/main/Caca.png"
+        alt="Cacá"
+      >
+
+      <div>
+        <strong>LUCAS LIMA</strong>
+        <span>design gráfico</span>
+      </div>
+    </div>
+
+    <div class="colo-block">
+      <span class="colo-label">fale comigo</span>
+
+      <a
+        href="https://wa.me/5577981279726"
+        target="_blank"
+        rel="noopener noreferrer"
+      >(77) 98127-9726</a>
+
+      <a href="mailto:lucasst.lima09@gmail.com">
+        lucasst.lima09@gmail.com
+      </a>
+    </div>
+
+    <div class="colo-block">
+      <span class="colo-label">o que eu faço</span>
+
+      <p>
+        identidade visual, marca, cartaz, social media,
+        editorial e embalagem
+      </p>
+    </div>
+
+  </div>
+
+  <div class="colo-bar" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </div>
+
+  <div class="colo-foot">
+    <span>construindo seu projeto</span>
+    <span>2026</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
